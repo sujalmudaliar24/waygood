@@ -208,7 +208,7 @@ export const universities = [
         country: "Canada",
         city: "Montreal",
         flag: "🇨🇦",
-        logo: "https://imgs.search.brave.com/5FfMzdGU-YwGYF6Op0XDEcl-K4yPLC5-xcofPp01i7I/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8xLzExL01j/R2lsbF91bml2X2Nh/X2xvZ28ucG5nLzI1/MHB4LU1jR2lsbF91/bml2X2NhX2xvZ28u/cG5nP3V0bV9zb3Vy/Y2U9d3d3Lndpa2lk/YXRhLm9yZyZhbXA7/dXRtX2NhbXBhaWdu/PXJlc3QmYW1wO3V0/bV9jb250ZW50PXRo/dW1ibmFpbA",
+        logo: "https://imgs.search.brave.com/9fyTmgAX18BzGKET8o0qVWI0IPVZBmS6q0Q_W3CmYhw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8xLzExL01j/Z2lsbF91bml2X2Nh/X2xvZ28ucG5nLzI1/MHB4LU1jZ2lsbF91/bml2X2NhX2xvZ28u/cG5nP3V0bV9zb3Vy/Y2U9d3d3Lndpa2lk/YXRhLm9yZyZhbXA7/dXRtX2NhbXBhaWdu/PXJlc3QmYW1wO3V0/bV9jb250ZW50PXRo/dW1ibmFpbA",
         programs: "400+",
         badge: "Research Intensive",
         image: "https://imgs.search.brave.com/LqzjwoXDaXCFf_E5YKDkwWx52sMN4kbyCkbUqPPKO2Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjAz/Mzg3OTMwMS9waG90/by90aGUtbWNnaWxs/LXVuaXZlcnNpdHkt/Y2FtcHVzLWluLW1v/bnRyZWFsLXF1ZWJl/Yy1jYW5hZGEtb24t/bW9uZGF5LWZlYi0y/Ni0yMDI0LW1vbnRy/ZWFscy1tY2dpbGwu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PU8tZ01fX09kOFJx/ZG9tVHBoZXFoMmto/dkZPZm1sb3NRVno2/OWd4VnZJdEE9",
