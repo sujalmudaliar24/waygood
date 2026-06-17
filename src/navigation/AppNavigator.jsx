@@ -3,7 +3,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 import HomeScreen from '../screens/HomeScreen';
-import DetailsScreen from '../screens/DetailsScreen';
+import DetailsScreen from '../screens/DetailScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -13,7 +13,7 @@ const AppNavigator = () => {
             <Stack.Navigator
                 initialRouteName="Home"
                 screenOptions={{
-                    headerTitleAlign: 'center',
+                    headerShown: false,
                     animation: 'slide_from_right',
                 }}
             >
